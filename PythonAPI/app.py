@@ -39,9 +39,9 @@ def show_menu() -> None:
     """Print the calculator menu."""
     print("\nBasic Calculator")
     print("----------------")
+    print("0. Quit")
     for key, (name, _symbol, _func) in OPERATIONS.items():
         print(f"{key}. {name}")
-    print("q. Quit")
 
 
 def read_number(prompt: str) -> float:
@@ -69,11 +69,11 @@ def main() -> None:
     while True:
         show_menu()
         choice = input("Choose an option: ").strip().lower()
-        if choice == "q":
+        if choice in ("0", "q"):
             print("Goodbye!")
             break
         if choice not in OPERATIONS:
-            print("Invalid option. Please choose 1-4 or q.")
+            print("Invalid option. Please choose 0-4.")
             continue
         a = read_number("Enter first number: ")
         b = read_number("Enter second number: ")
