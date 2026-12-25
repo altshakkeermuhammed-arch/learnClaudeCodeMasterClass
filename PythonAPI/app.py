@@ -1,4 +1,18 @@
-# app.py — Basic Calculator
+"""
+File:        app.py
+Description: Basic command-line calculator with a menu-driven interface.
+Operations:  Add, Subtract, Multiply, Divide (division by zero is reported
+             as an error instead of crashing).
+Usage:       python app.py
+             Choose 0 (or q) to quit, 1-4 to pick an operation.
+
+Author:      Muhammed Shakkeer
+Created:     2026-12-24
+Modified:    2026-12-25
+Version:     1.0.0
+
+Copyright (c) 2026 Muhammed Shakkeer. All rights reserved.
+"""
 
 
 def add(a: float, b: float) -> float:
